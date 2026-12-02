@@ -1,7 +1,5 @@
-runs/*
-!runs/.keep
-__pycache__/
-*.pyc
-.venv/
+dbee
+*.exe
+*.out
+.dbee/
 dist/
-installer/installer
